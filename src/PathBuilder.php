@@ -51,12 +51,16 @@ class PathBuilder
         return $this;
     }
 
-    public function response(int $status, array $response): self
+    public function response(?string $status, array $response): self
     {
         if (!isset($this->operation['responses'])) {
             $this->operation['responses'] = [];
         }
 
+        if ($status === null) {
+            $status = 'default';
+        }
+        
         $this->operation['responses'][(string)$status] = $response;
         return $this;
     }
