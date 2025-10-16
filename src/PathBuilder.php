@@ -9,7 +9,8 @@ class PathBuilder
     public function __construct(
         private OpenApiService $service,
         private string $path
-    ) {}
+    ) {
+    }
 
     public function method(string $method): self
     {
