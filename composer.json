@@ -1,0 +1,29 @@
+{
+    "name": "organiseyou/openapi-generator",
+    "description": "Library to generate openapi specification",
+    "type": "library",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "^3.5",
+        "phpunit/phpunit": "^8.5"
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Joris Ros",
+            "email": "joris.ros@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "OrganiseYou\\OpenApi\\": "src/"
+        }
+    },
+    "scripts": {
+        "all": "composer cs && composer test",
+        "cs": "php vendor/bin/phpcs --standard=PSR12 src",
+        "test": "php vendor/bin/phpunit  --bootstrap tests/bootstrap.php tests"
+    }
+}
