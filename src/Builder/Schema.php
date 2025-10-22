@@ -1,8 +1,10 @@
 <?php
 
-namespace OrganiseYou\OpenApi;
+namespace OrganiseYou\OpenApi\Builder;
 
-class SchemaBuilder
+use OrganiseYou\OpenApi\OpenApiService;
+
+class Schema
 {
     private array $schema = [
         'type' => 'object',
