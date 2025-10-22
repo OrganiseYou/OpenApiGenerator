@@ -1,8 +1,10 @@
 <?php
 
-namespace OrganiseYou\OpenApi;
+namespace OrganiseYou\OpenApi\Builder;
 
-class PathBuilder
+use OrganiseYou\OpenApi\OpenApiService;
+
+class Path
 {
     private array $operation = [];
 

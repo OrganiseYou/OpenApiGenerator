@@ -2,6 +2,9 @@
 
 namespace OrganiseYou\OpenApi;
 
+use OrganiseYou\OpenApi\Builder\Path;
+use OrganiseYou\OpenApi\Builder\Schema;
+
 class OpenApiService
 {
     private array $spec = [];
@@ -63,14 +66,14 @@ class OpenApiService
         return $this;
     }
 
-    public function path(string $path): PathBuilder
+    public function path(string $path): Path
     {
-        return new PathBuilder($this, $path);
+        return new Path($this, $path);
     }
 
-    public function schema(string $name): SchemaBuilder
+    public function schema(string $name): Schema
     {
-        return new SchemaBuilder($this, $name);
+        return new Schema($this, $name);
     }
 
     public function generate(): array
